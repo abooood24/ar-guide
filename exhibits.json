@@ -1,0 +1,9 @@
+{
+  "marker_size_mm": 80,
+  "dictionary": "DICT_4X4_50",
+  "exhibits": {
+    "3": {"title": "Tutankhamun's Mask", "lines": ["18th Dynasty, c. 1323 BC", "Gold, lapis lazuli, quartz", "Hall 3 - Grand Egyptian Museum"], "color": [0, 170, 230]},
+    "11": {"title": "MSA Engineering Building", "lines": ["Faculty of Engineering", "Computer Vision Lab - Floor 2", "Open 9:00 - 17:00"], "color": [200, 120, 30]},
+    "25": {"title": "Rosetta Stone (replica)", "lines": ["196 BC, Ptolemaic decree", "Hieroglyphic, Demotic, Greek", "Key to deciphering hieroglyphs"], "color": [60, 160, 60]}
+  }
+}
